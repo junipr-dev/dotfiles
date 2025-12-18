@@ -1,0 +1,21 @@
+Host github.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/id_ed25519_github2
+  IdentitiesOnly yes
+
+Host junipr-vps
+  HostName 204.152.223.104
+  User deploy
+  IdentityFile ~/.ssh/id_ed25519_vps_new
+  IdentitiesOnly yes
+
+Host *
+  AddKeysToAgent yes
+  StrictHostKeyChecking accept-new
+
+Host eldridge-media
+    HostName 192.168.99.83
+    Port 25831
+    User jesse
+    IdentityFile ~/.ssh/id_ed25519

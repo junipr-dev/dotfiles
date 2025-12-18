@@ -1,0 +1,57 @@
+[
+  {
+    "content": "Survey current /home/jesse directory structure and existing projects",
+    "status": "completed",
+    "activeForm": "Surveying current directory structure"
+  },
+  {
+    "content": "Check current git configuration and .gitignore rules",
+    "status": "completed",
+    "activeForm": "Checking git configuration"
+  },
+  {
+    "content": "Create new directory structure (portfolio/, work/, school/, junipr/, projects/, infrastructure/)",
+    "status": "completed",
+    "activeForm": "Creating new directory structure"
+  },
+  {
+    "content": "Move utilities to infrastructure/system-utilities and symlink to /usr/local/bin",
+    "status": "completed",
+    "activeForm": "Moving utilities to infrastructure"
+  },
+  {
+    "content": "Set up dotfiles repo with GNU Stow structure",
+    "status": "in_progress",
+    "activeForm": "Setting up dotfiles repo"
+  },
+  {
+    "content": "Initialize infrastructure repo and convert utilities",
+    "status": "pending",
+    "activeForm": "Initializing infrastructure repo"
+  },
+  {
+    "content": "Initialize projects repo and move AI collab projects",
+    "status": "pending",
+    "activeForm": "Initializing projects repo"
+  },
+  {
+    "content": "Move existing git repos to junipr/ folders",
+    "status": "pending",
+    "activeForm": "Moving existing git repos"
+  },
+  {
+    "content": "Set up global gitignore and conditional git configs",
+    "status": "pending",
+    "activeForm": "Setting up git configuration"
+  },
+  {
+    "content": "Update CLAUDE.md with new paths and structure",
+    "status": "pending",
+    "activeForm": "Updating CLAUDE.md"
+  },
+  {
+    "content": "Verify all repos have correct remotes and are pushed",
+    "status": "pending",
+    "activeForm": "Verifying git remotes and pushing"
+  }
+]

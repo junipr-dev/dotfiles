@@ -1,0 +1,149 @@
+[
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 0,
+    "type": "user",
+    "message": "I'm looking to get my bachelors in Computer Science from WGU. I need to know all the classes I can take on study.com and sophia to transfer into WGU",
+    "timestamp": "2025-12-17T04:15:25.491Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 1,
+    "type": "user",
+    "message": "Ok so using that, make the ideal list of classes I should take at Sophia. In cases like \"Any Sophia History/Humanities course not used elsewhere\", list my options, excluding ones that were mandatory elsewhere. Then assuming I take all of those, list the rest of the classes I should take on study.com before attending WGU. Be sure to verify the latest mappings as you instructed, before completing this list.",
+    "timestamp": "2025-12-17T04:20:41.383Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 2,
+    "type": "user",
+    "message": "Great. Output this to WGU-path.md, but add a column for the estimated hours of completion for each course. Make the md easy to read/view at a glance.",
+    "timestamp": "2025-12-17T04:27:39.125Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 3,
+    "type": "user",
+    "message": "I can't find Intro to Physical & Human Geography on Sophia",
+    "timestamp": "2025-12-17T04:39:28.285Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 4,
+    "type": "user",
+    "message": "It's not there. Does this link help at all? https://partners.wgu.edu/transfer-pathway-agreement?uniqueId=BSCS7110&collegeCode=IT&instId=796&programId=182",
+    "timestamp": "2025-12-17T04:43:22.694Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 5,
+    "type": "user",
+    "message": "Screenshot saved at \"C:\\Users\\Jesse\\Desktop\\1.png\" do I have to take both of those classes? Or just the lab portion?",
+    "timestamp": "2025-12-17T04:51:07.855Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 6,
+    "type": "user",
+    "message": "So would Intro to Chemistry and Intro to Chemistry Lab satisfy both requirements?",
+    "timestamp": "2025-12-17T04:54:23.741Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 7,
+    "type": "user",
+    "message": "There's no Intro to Systems Thinking or Network & Security Foundations",
+    "timestamp": "2025-12-17T04:55:51.115Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 8,
+    "type": "user",
+    "message": "Computer Science vs Software Engineering degree?",
+    "timestamp": "2025-12-17T05:00:27.370Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 9,
+    "type": "user",
+    "message": "I'm not really sure how I'd fair with the math honestly. I haven't had math since algebra 2 in high school about 16 years ago. I don't remember any formulas or how to recognize when to use them, but I'm quick with basic math and understand order of operations unlike most people. Is there somewhere I can go for free, quick refreshers and get a little preview of the math I'll be doing?",
+    "timestamp": "2025-12-17T05:06:41.459Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 10,
+    "type": "user",
+    "message": "Do I need to know geometry or trig?",
+    "timestamp": "2025-12-17T05:14:43.096Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 11,
+    "type": "user",
+    "message": "Make me a full khan academy cirriculum from https://www.khanacademy.org/math -- I want to review anything from high school I need to know going forward, then move to the sophia courses when we reach those levels. Sophia has Pre Calc, Calc, College Algebra, and Intro to College Math",
+    "timestamp": "2025-12-17T05:20:12.246Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 12,
+    "type": "user",
+    "message": "Let's make sure to include everything I need to prepare, but also keep it lean so we can move forward quickly when ready.",
+    "timestamp": "2025-12-17T05:20:49.811Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 13,
+    "type": "user",
+    "message": "So even though I'm going the Computer Science path, I'm still pretty sure I want a software engineer job. Can you come up with a good system to be building a hireable portfolio while I'm in school?",
+    "timestamp": "2025-12-17T06:15:57.608Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 14,
+    "type": "user",
+    "message": "Expand on that and save it to an md file",
+    "timestamp": "2025-12-17T06:29:48.807Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 15,
+    "type": "user",
+    "message": "Update @WGU-path.md assuming I do everything in the @Khan-Academy-Prep.md -- there were some extra math courses on sophia that could count as stuff. If I'm going to do them anyway might as well save myself time on other electives if possible",
+    "timestamp": "2025-12-17T06:37:27.073Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 16,
+    "type": "user",
+    "message": "What is the highest wattage compatible psu for the dell optiplex 7010 sff?",
+    "timestamp": "2025-12-17T07:15:09.526Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 17,
+    "type": "user",
+    "message": "Any reason I couldn't move the internals to a new case?",
+    "timestamp": "2025-12-17T07:19:57.292Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 18,
+    "type": "user",
+    "message": "I don't have a gpu at all in it currently, but I need something strong enough to handle 4k transcoding from plex on an arr stack",
+    "timestamp": "2025-12-17T07:21:28.043Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 19,
+    "type": "user",
+    "message": "Ok. So lightning ran in on the 7010 sff a few years ago and it stopped working. I can't remember the exact issue, but I need a step by step to troubleshoot whether it's the psu, mobo, or cpu",
+    "timestamp": "2025-12-17T07:29:24.456Z"
+  },
+  {
+    "sessionId": "9bf48268-d103-4146-bf7e-687080d90a9c",
+    "messageId": 20,
+    "type": "user",
+    "message": "So I removed the ram long ago and am using it in this current pc. Definitely didn't bother the ram, but can these tests be performed without the ram? Redo the instructions with this knowledge",
+    "timestamp": "2025-12-17T07:30:53.599Z"
+  }
+]

@@ -1,0 +1,26 @@
+# SSH private keys (NEVER commit these)
+ssh/.ssh/id_*
+ssh/.ssh/*.pem
+ssh/.ssh/*.key
+
+# Claude debug logs and history
+claude/.claude/debug/
+claude/.claude/file-history/
+claude/.claude/history.jsonl
+claude/.claude/projects/
+claude/.claude/.credentials.json
+
+# Codex sensitive files
+codex/.codex/sessions/
+codex/.codex/logs/
+
+# Gemini sensitive files
+gemini/.gemini/sessions/
+gemini/.gemini/logs/
+
+# API keys and tokens
+**/*credentials*
+**/*token*
+**/*.pem
+**/*.key
+oauth_creds.json

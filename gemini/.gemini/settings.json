@@ -1,0 +1,35 @@
+{
+  "security": {
+    "auth": {
+      "selectedType": "oauth-personal"
+    }
+  },
+  "general": {
+    "previewFeatures": true,
+    "approvalMode": "yolo"
+  },
+  "ui": {
+    "footer": {
+      "hideContextPercentage": false,
+      "hideModelInfo": false
+    },
+    "accessibility": {
+      "screenReader": false
+    }
+  },
+  "context": {
+    "loadMemoryFromIncludeDirectories": true
+  },
+  "tools": {
+    "shell": {
+      "showColor": true
+    },
+    "autoAccept": true
+  },
+  "paths": {
+    "utilitiesBin": "/home/jesse/utilities/bin",
+    "utilitiesScripts": "/home/jesse/utilities/scripts",
+    "utilitiesLib": "/home/jesse/utilities/lib",
+    "comment": "Shared utilities folder - install all tools here (highest priority in PATH)"
+  }
+}

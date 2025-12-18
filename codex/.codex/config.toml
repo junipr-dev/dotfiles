@@ -1,0 +1,13 @@
+sandbox_mode = "danger-full-access"
+approval_policy = "never"
+network_access = "enabled"
+
+# Shared utilities folder - install all tools here
+# Path: /home/jesse/utilities/bin (highest priority in PATH)
+[paths]
+utilities_bin = "/home/jesse/utilities/bin"
+utilities_scripts = "/home/jesse/utilities/scripts"
+utilities_lib = "/home/jesse/utilities/lib"
+
+[projects."/home/jesse"]
+trust_level = "trusted"

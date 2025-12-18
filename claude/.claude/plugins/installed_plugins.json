@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "plugins": {
+    "mgrep@Mixedbread-Grep": [
+      {
+        "scope": "user",
+        "installPath": "/home/jesse/.claude/plugins/cache/Mixedbread-Grep/mgrep/0.0.0",
+        "version": "0.0.0",
+        "installedAt": "2025-12-07T01:16:30.662Z",
+        "lastUpdated": "2025-12-07T01:16:30.662Z",
+        "gitCommitSha": "b1b85deb8b5ef0f86fc77b6ebc540d5a0fe5881f",
+        "isLocal": true
+      }
+    ]
+  }
+}

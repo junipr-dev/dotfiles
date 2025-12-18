@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Download all 436 Income School video transcripts using yt-dlp",
+    "status": "completed",
+    "activeForm": "Downloading all 436 Income School video transcripts using yt-dlp"
+  },
+  {
+    "content": "Clean up old attempt files from codex/ and gemini/ directories",
+    "status": "completed",
+    "activeForm": "Cleaning up old attempt files from codex/ and gemini/ directories"
+  },
+  {
+    "content": "Run Codex agent to analyze all videos chronologically and create comprehensive guide",
+    "status": "in_progress",
+    "activeForm": "Running Codex agent to analyze all videos chronologically and create comprehensive guide"
+  },
+  {
+    "content": "Run Gemini agent to analyze all videos chronologically and create comprehensive guide",
+    "status": "in_progress",
+    "activeForm": "Running Gemini agent to analyze all videos chronologically and create comprehensive guide"
+  },
+  {
+    "content": "Analyze both Codex and Gemini outputs",
+    "status": "pending",
+    "activeForm": "Analyzing both Codex and Gemini outputs"
+  },
+  {
+    "content": "Synthesize master blog guide from both analyses",
+    "status": "pending",
+    "activeForm": "Synthesizing master blog guide from both analyses"
+  }
+]

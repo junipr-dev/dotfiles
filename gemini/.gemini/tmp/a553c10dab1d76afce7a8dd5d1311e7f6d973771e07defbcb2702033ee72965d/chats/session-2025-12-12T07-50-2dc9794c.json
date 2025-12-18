@@ -1,0 +1,686 @@
+{
+  "sessionId": "2dc9794c-8ae5-4cec-a97b-911eea2f5c3f",
+  "projectHash": "a553c10dab1d76afce7a8dd5d1311e7f6d973771e07defbcb2702033ee72965d",
+  "startTime": "2025-12-12T07:50:18.223Z",
+  "lastUpdated": "2025-12-12T07:52:59.725Z",
+  "messages": [
+    {
+      "id": "0e3f22e1-3f47-4010-9733-92304a1b4d24",
+      "timestamp": "2025-12-12T07:50:18.224Z",
+      "type": "user",
+      "content": "I'm launching a YouTube channel with this concept:\n\n**NICHE:** Modern mysteries & crime investigations\n- 50% internet-focused (scams, cybercrime, dark web stories, internet mysteries)\n- 50% traditional true crime (murder mysteries, cold cases, con artists, heists)\n\n**FORMAT:**\n- Deep dive videos (30-40 min) - complex investigations\n- Quick explainer videos (16-24 min) - trending/timely topics\n- Shorts (60 sec) - viral hooks and teasers\n- NO FACE - voiceover + visuals only (documentary style)\n\n**TONE:**\n- Investigative and authoritative\n- Documentary-style narration\n- Focus on \"how it happened\" and \"how they got caught\"\n- Educational but engaging\n\n**TARGET AUDIENCE:**\n- True crime fans\n- People interested in scams/fraud protection\n- Mystery/puzzle enthusiasts\n- Ages 18-45, educated, curious\n\n**SIMILAR CHANNELS:**\nCoffeezilla, Barely Sociable, Nexpo, JCS, LEMMiNO, That Chapter\n\n**TASK:**\nGenerate 10 unique YouTube channel name suggestions that:\n1. Sound professional and authoritative\n2. Hint at investigation/mystery/crime themes\n3. Are memorable and easy to spell\n4. Work for both internet AND traditional crime\n5. Aren't too similar to existing major channels\n\nFor each suggestion:\n- Check if the name appears to be available (search YouTube, Google)\n- Note if there are any similar channels using that name\n- Rate the availability (Available / Might be taken / Taken)\n\nOutput format:\n1. [Channel Name] - [Brief explanation] - Availability: [status]\n2. [Channel Name] - [Brief explanation] - Availability: [status]\netc.\n\nFocus on names that are 1-3 words, easy to remember, and brandable.\n\n\n"
+    },
+    {
+      "id": "0e3be588-7e87-4521-8568-048f4211f5c9",
+      "timestamp": "2025-12-12T07:50:34.558Z",
+      "type": "gemini",
+      "content": "I will generate 10 unique YouTube channel name suggestions and check their availability.",
+      "thoughts": [
+        {
+          "subject": "Seeking Channel Names",
+          "description": "I've been brainstorming channel names that fit the user's criteria. I've focused on terms associated with mystery, investigation, and crime, trying to avoid any overlap with the mentioned channels. I'm aiming for concise, professional-sounding names that are easy to remember and spell. I am also focusing on names that indicate modern mysteries, and crime, to match the brief.",
+          "timestamp": "2025-12-12T07:50:22.383Z"
+        },
+        {
+          "subject": "Generating Name Ideas",
+          "description": "I've expanded the list of potential channel names. I'm now trying to find names that hint at the intersection of digital and real-world investigations. I've been refining my brainstorming to ensure each name is unique and evokes the right tone. I've also eliminated some options as potentially too similar to existing channels.",
+          "timestamp": "2025-12-12T07:50:26.061Z"
+        },
+        {
+          "subject": "Finalizing Name Selections",
+          "description": "I've been further refining the list, weighing the pros and cons of each potential channel name. I'm focusing on originality and memorability. I'm prioritizing names that encompass both modern and traditional crime, and I've started checking for existing channels through Google Search. I'm aiming to avoid anything too niche or that might limit the channel's scope.",
+          "timestamp": "2025-12-12T07:50:30.089Z"
+        },
+        {
+          "subject": "Refining Name Candidates",
+          "description": "I've finalized a list of potential names, focusing on their memorability and relevance. Now, I'm verifying the availability of each name through Google searches. I'm checking for existing YouTube channels and general online presence to minimize overlap and ensure uniqueness, and I'm beginning the first batch of searches.",
+          "timestamp": "2025-12-12T07:50:33.595Z"
+        },
+        {
+          "subject": "Verifying Channel Names",
+          "description": "I'm currently engaged in the initial Google searches to check the availability of the channel names. I've broken the searches into two batches for efficiency, checking both \"YouTube [Name]\" and \"[Name]\" directly. My focus is on identifying any existing channels or significant online presence that would make a name unsuitable. I'm ready to adjust the list if needed, after the first batch of results.",
+          "timestamp": "2025-12-12T07:50:34.488Z"
+        }
+      ],
+      "tokens": {
+        "input": 5264,
+        "output": 98,
+        "cached": 0,
+        "thoughts": 1195,
+        "tool": 0,
+        "total": 6557
+      },
+      "model": "gemini-3-pro-preview",
+      "toolCalls": [
+        {
+          "id": "google_web_search-1765525834492-56aba7e225e888",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Open Dossier\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525834492-56aba7e225e888",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Open Dossier\" YouTube channel\":\n\nThe \"Open Dossier\" YouTube channel features videos explaining various historical cases and events. Some of the topics covered include the Lindbergh Kidnapping, the Enron collapse, the Bernie Madoff Ponzi scheme, the Atlanta Child Murders, the West Memphis Three, the Unabomber, the Zodiac Killer, the Tylenol Murders, and the Golden State Killer[1]. The channel has 10 videos, with the most recent uploads occurring within the last few weeks[1].\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1V27PuXLExX7KKnr-sluhnjBoFiWBKNUqXvVJhg0tg1dYqAS08mV45JVQf-64GZOJx5REaTIoOm4H1v70_CcYVOf6ev64YWsDj3S0w_2GaADOYkrB0k_D0M_yhsxC6Q==)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:01.373Z",
+          "resultDisplay": "Search results for \"\"Open Dossier\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525834492-d056bfc7e3634",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Modern Motive\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525834492-d056bfc7e3634",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Modern Motive\" YouTube channel\":\n\nThe \"Modern Motive\" YouTube channel appears to be named \"Modern Motivation\" and can be found at the handle @ModernMotivation22.[1] This channel has 4 subscribers and focuses on reuploading motivational clips to inspire individuals.[1]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFofXfhbnFbDXttV4rAHpVVDN6LecKO6KHhj-a1mEmkb_FxkpY1juGpyYQE2CrUjDpbcmC7DOq-QrmfOOBFqn6SPUW8RPOFodIUN6DAoDiml3qfpsTeq_CVdYgtlB6mHX3MnTJ5alqMmmnLa6GVsxiVhJrq)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:01.373Z",
+          "resultDisplay": "Search results for \"\"Modern Motive\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525834492-d169d2af29138",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Trace Pattern\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525834492-d169d2af29138",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Trace Pattern\" YouTube channel\":\n\nThe term \"Trace Pattern\" does not appear to refer to a single, distinct YouTube channel. Instead, it is a common phrase used in the titles and descriptions of numerous YouTube videos across various channels, primarily related to sewing, dressmaking, and art. These videos offer tutorials and tips on how to accurately trace patterns for different purposes[1][2][3][4][5][6][7].\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbDqm1SF5yPVe3byaVD6vixHYJ_UCi2LN12ynw12h_T8ipe3-YQdiC2VZ44vzUNpZjds7Wxb0AvweH-Q1PnSAMR2qd4Z7-_cndgJAcFhKbwQ6IbeWxblXy1a03VyRMvjH-Hn8Dmo8=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECafGbrul8lV-RfAn8qi4gUeEKpgQ6hFqxTJBsuNm5_837ejbdSVXVXqsAP0XJga0nBflfV5B8bHqc6SiHBjogs2eY6ExB53pO1i8hv5Lz6JzB03vlV9dhU__uzewpukr7BHPWFY0=)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK2nv9G6lA37DN67pAz-Q8pIM5L9lRCGOHTz63zbF4kQ7WciwU48oN5h-PkuULIYpaV8h_BVrPh5-iy1ZTyyYB-78gWdJLF7uvSgA5PsB7c45uvhEm7g_2jZ-k0nY5akhcRYSMVOg=)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf9ESj5EoIYJgGj-fmiCqGnbIwCSp7q3MiqeonPJHQJhq_KyyMB6gvj574i__5SEAIhjqA-4PQO7A1K07pgQJmZ7JxbjhFuVHteUhuY7cPzYFIKJM2V4qxvF8-vTLZEo9n9H9PgxY=)\n[5] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL1eas7uwHD9Rh1hobbqsm8OrtayDlMbHxXWqU6l-sgC1qhgEg6dRSCndXvHCoZ_z0bvej2GJQyKBziHQrbNec4Fet12HmZruU1iVnhxAo38GqaHSRP0SnmdI6zROpK51tAFJsaeA=)\n[6] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh3Z7yDycNXBqq84u-bk2BEdwpV_5Wg-Ki67Ik4LNgZfG5Qcb2l68ckYeIOUhLTGR_xhqaLxURrLiKbes9XKYjIesJfQugmqwW7EcxawF8-O6Ds5dQMY7e6Mv7Rs7Jy0h0RGYIdvY=)\n[7] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElXErkMrD-boyqeavA1p_35E-2sikHzsOu82RH3QCHLgdYFcsEdMKLNPIADFnevg0CxNnrEmV2fpYoXW2d66nqMp7KuFqnqsVWfjSPI1zc5bWBCVuVkyHBeREXDOHGY8mPSPSlFZU=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:01.373Z",
+          "resultDisplay": "Search results for \"\"Trace Pattern\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525834518-9f6f9f3ca1e5f8",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"The Crime Ledger\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525834518-9f6f9f3ca1e5f8",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"The Crime Ledger\" YouTube channel\":\n\n\"The Crime Ledger\" is a YouTube channel that focuses on true crime stories. It features content ranging from unsolved mysteries and shocking confessions to high-stakes heists, cartel betrayals, and FBI manhunts[1][2]. The channel aims to uncover the stories behind captivating cases, presenting them in a documentary-like style with a focus on cinematic detail[1][2]. Some of the topics covered include famous serial killers like the Zodiac Killer, Gary Ridgway, Andrei Chikatilo, Dennis Rader (BTK Killer), Aileen Wuornos, and Richard Ramirez[1]. The channel also explores organized crime, bank vault breaches, and how ordinary people became masterminds in criminal networks[2].\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdViemtNFjW81mNVUhhqsKBxlYFA5uH4bdq07qu5QCaX1bQZUtdfkWiAiyHo6UpH2r7MVIIHXOP9lKCwDV36ECFDKWM16leiE88re1YuFqWZkvmsc1zOzWNMJ-8qNUWnM=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE47hwKJtVZOa7Pk2dFNg-xnbyhqrmCTgMivG11mU4JwXTybriOKAF0CvVrM_avzfiZBtbxHonhgCc9A3a4TtuN1iy-fz1aovh4RxC5h93CSHAwXbK-wU7n6dNSFZqN0wmE7EAsJw==)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:01.373Z",
+          "resultDisplay": "Search results for \"\"The Crime Ledger\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525834545-955e4fb6b04a",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Verified Record\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525834545-955e4fb6b04a",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Verified Record\" YouTube channel\":\n\nThe term \"Verified Record\" on YouTube can refer to several different concepts:\n\n1.  **Gaming Content and Speedruns:** In the gaming community, \"verified record\" often refers to a documented and authenticated achievement, such as a speedrun or a 100% completion run in a video game. For example, a video titled \"Swords and Souls: Neverseen 100% in 8:21:09 (Verified Record)\" by RexBmx suggests content focused on achieving and documenting such records[1]. Similarly, discussions around beating world records in games like Gorilla Tag also use the term \"VERIFIED RECORD\" often linking to platforms like speedrun.com for official verification[2].\n2.  **YouTube Verification Badge:** This is a badge (a gray checkmark or a music note for Official Artist Channels) that YouTube grants to channels to signify that they are the official channel of a creator, artist, company, or public figure. This badge helps distinguish authentic channels from impersonators[3][4][5]. To be eligible for the standard verification badge, a channel typically needs at least 100,000 subscribers, an authentic and complete channel setup, and must adhere to YouTube's community guidelines[3][5]. Official Artist Channels, for musicians, can receive a special music note badge[4][6].\n3.  **General Record Verification Process:** More broadly, \"record verification\" can refer to the meticulous process of authenticating and validating world record attempts to ensure accuracy, fairness, and adherence to established rules[7].\n\nWhile there isn't a single, prominent YouTube channel *named* \"Verified Record\" that emerged from the search, the term is widely used within the platform to describe authenticated achievements, particularly in gaming, and to denote official channels through YouTube's verification system.\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGViJvbCvGprDCVCFJc_e7VSXlO4uqlUYZcXcpnuaJj4-SmgSVytxwpODZSl0ppgO-YFQGhCZb_rS3wTWMRweVoS23xMg7h-bo7XbXu2D7oVNVXw4JBk-ueNsIumlV7wHlevnQv9Q=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNFG8Rwj4VWCZTmBYmjpA4Wq9ZGHDz3XU94WF1FjnKSY6ullCWFM5pRyBFq9EyWWX6BLS8aW1NDTTFkSdyV6V8h9iA_vKtoezIClV1_EZZE0OyAD2PGmuZnjwxANQ7i8fXPJ0l2oo=)\n[3] sidesmedia.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRjt-Qqs0qsdIJFwq4EGW_ShxyLfLoOIBpvwIzcCfFVIM0I5GYKXl_UbkK0I8wZ2kYXumm6559xXKe9fz57ib2UniRCBIbO3AsAbfZYe-isO0dYG9C8SNYevZ8on-KvvEiWftoNShi-f_IPhriTO9GzA==)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIpgZmlh-WaP-EZ5mAuppus8ESO2IkwKRBPZh-N23BNkb7c-jEAn2RTVRpXXXoJGstE7NxW3GXzvlcrVOIKfNu9BSa5sUELtUEdZ7uSm48Bst_Zabc86l5fFF3lE0UUh19cY9gwC8=)\n[5] google.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDuljjFmYBjNAuQtSKI5rM396EPls7gFCZpdWGPMPNJrVWrTXrGuK7JwpUWeIjKjJ-DEANtfLnY5aar8i1ODhlhpn2I4EKy81bPuUgTySEdg_gYt_YS0M5oqfXOQbEJrGXhNnv4FBhZqJyJ_p-HUQKfRo=)\n[6] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHibmyLVqB2N2fet_L5ibSTGRWFu1bvjUZe4I_DP5u3aiylxkCRmByvIPQC_phz1Z27EY-MmKwqGh1_YJhUbxRby7nTqaru-zJFFNzh-HIoz2gDxx4WQHkiZ5DADgG7YCnG5gaAMls=)\n[7] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdId3sOOVFA2-6WaZ6k757XTxntvroj_c-w9AsyMtP255xyqTDUBg3JMjF32EmMbqsaTgLP4-NGyuOdopyCH81j7wImwdFSWtH17Zx3tvCCMEKCRUCCXtqSBSJRm-qQfy7Yruc5KM=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:01.373Z",
+          "resultDisplay": "Search results for \"\"Verified Record\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        }
+      ]
+    },
+    {
+      "id": "3fb35a7b-6782-4c69-a580-a115780dc924",
+      "timestamp": "2025-12-12T07:51:11.415Z",
+      "type": "gemini",
+      "content": "I will continue checking the availability of potential channel names, including some new options to replace the ones that were already taken.",
+      "thoughts": [
+        {
+          "subject": "Investigating Initial Leads",
+          "description": "I'm currently reviewing the initial results, focusing on potential pathways. \"Open Dossier\" appears too generic, a dead end. However, \"Modern Motive\" shows promise, with readily available information. My next step is to further investigate this potential avenue.",
+          "timestamp": "2025-12-12T07:51:05.198Z"
+        },
+        {
+          "subject": "Exploring Alternative Channels",
+          "description": "I've just finished the first batch's analysis and am pivoting. Both \"Open Dossier\" and \"The Crime Ledger\" are already in use, so I'm moving on to replacements. I'm prioritizing the more unique and available options from the second batch, such as \"Case Vector\" and \"Sector Investigation,\" and will assess their potential for differentiation.",
+          "timestamp": "2025-12-12T07:51:09.007Z"
+        },
+        {
+          "subject": "Examining the Replacements",
+          "description": "I'm now deep in the second batch, sifting through the YouTube search results. \"Case Vector\" and \"Sector Investigation\" show some promise, offering a fresh angle, and \"Signal Crime\" is intriguing. \"The Inquiry\" could be a strong contender, too, but I need to see more before making any definitive decisions. I'm focusing on originality and availability.",
+          "timestamp": "2025-12-12T07:51:09.999Z"
+        }
+      ],
+      "tokens": {
+        "input": 8483,
+        "output": 188,
+        "cached": 0,
+        "thoughts": 460,
+        "tool": 0,
+        "total": 9131
+      },
+      "model": "gemini-3-pro-preview",
+      "toolCalls": [
+        {
+          "id": "google_web_search-1765525870005-2038e6541267c",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Evidence Log\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525870005-2038e6541267c",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Evidence Log\" YouTube channel\":\n\nThe YouTube channel \"The Evidence Log\" focuses on exploring unsolved mysteries and infamous cases, as well as researching \"real monsters\".[1] The channel has 86 subscribers and has published 195 videos.[1]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnZL8pCkM2zEKvCUAVoo0Pygrt0Z2k2sx9sd6npxpsLadHWIxQthU5fZVO-7JEhEpRgop_FLeQem_LMD_mTLTItzMM5ba3xUUesrxycPO0g4mFlco3YE3NjNOjpaBUcE4ToA==)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Evidence Log\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525870006-374e6f045138b8",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Protocol Crime\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525870006-374e6f045138b8",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Protocol Crime\" YouTube channel\":\n\nThe \"Protocol Crime\" YouTube channel appears to refer to a true crime series or episode rather than a dedicated channel with that exact name. Specifically, \"Episode 1: Protocol\" is a YouTube video hosted by Stephanie Tinsley, which investigates the murder of Danny Harris. This video delves into the Memphis investigation, highlighting overlooked evidence and unanswered questions.[1]\n\nStephanie Tinsley, the host, is married to Mark Tinsley, an attorney involved in the high-profile Murdaugh case, and she brings her perspective to investigating wrongful convictions and flaws in the justice system.[1] The episode discusses the gruesome details of Danny Harris's murder and the subsequent investigation.[1]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3NOQ-yGcKxQZqn8R8su-j4B3kADOnx_Ju8k7UkMjRKTayB46wmj1VBOeVgMphdXt8wrtZYse10ml1aVcvGzUf5Dy5PBPLLGTL-U_ho72-ZEMuGhfprWYQiFoTlCJp9EOGHQqHEg==)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Protocol Crime\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525870135-9170990c0c37d",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Sector Investigation\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525870135-9170990c0c37d",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Sector Investigation\" YouTube channel\":\n\nI could not find a YouTube channel specifically named \"Sector Investigation\" in my search results.\n\nHowever, there are many YouTube channels that focus on investigative content, business analysis, and corporate insights, which might be related to what you're looking for. Some examples of channels that cover business, industry, or investigative topics include:\n\n*   **InvestigateTV** focuses on investigative journalism, including topics related to industries like oil and gas[1].\n*   **MagnatesMedia** and **Company Man** are mentioned as channels that delve into the entrepreneur's market, company timelines, marketing strategies, and industry trends[2][3].\n*   Channels like **Coffeezilla** and **Coldfusion** are known for documenting corporate disasters, fraud, and economic topics[4][3].\n*   The **U.S. Chemical Safety and Hazard Investigation Board (CSB)** has a YouTube channel that provides details on chemical incidents and process safety[5].\n\nIf you have more details about the type of content the \"Sector Investigation\" channel covered, I might be able to help you find a more specific alternative.\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNBRYdtIrQ61ibn4gJCt9W2PaCmym8flcLbGmHwFZ9G7qjboy79r30QmoO_yD9JJ5o4Ouy-D3YfRmfqPEd7nVmxxN5m-uT-UkEFO8x54YSJq5oUojQ2INWuRNdUrN8OOXCd_JJWok=)\n[2] upsilonit.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHndMDPFGDd-1j5Flg2PVqiNuyF4PBCZddG93UdGenu4Aok_h5q8HZqQmWq6CL64S9q-NHjL3iGqW2BUJBJ9sv-038mdSycVzFy3YpBNiqzcdjtLuR9zPX6E7KDSsxRdiQtMa7lakgU7S7Y9GQ7_u2vJfFec73UKRnH1WPPs-PKhfN7m7RtbzjRcDsUGQ4u7zJibXZeVv0=)\n[3] reddit.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyw-NAumwvuY5NMEWBQhYYr308Xx_UuB4ol8t4C-AAaQ1TxBu2mJomijZEZL7BYgYHHxn8xs6CZtwL9J9bvFr4i9yDW3JgiyUeAhasd9ihJk7OcDNwu0FthWOWgCzfwUemTBq27kFRfPOpm0OOkGpcgyxJIP2M1ESuFjAjMtAyaII0TmlQk0Nx1bO5Sjr9cjexpuTo9G0wKlLNphSjiMWIxw==)\n[4] reddit.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXtIRvFYo4N00b_OeeAsRGzg7WoQs8bB2O-MTZm8JIKeeIrqp8yB4nVliOSFCqsP-2_wXvYMoRXybIdspn3RXMkLbvL7tqI5fHoFTa0GbX0O47upvGNdA7WgUCdKzU52dNuMIOcDkCRiWvAqpNDzWsePX6LueC_zh0nAhBLxqdVqQ3QyZy5uTyhObgExCKGQuE7IjkECnMCWSDe7aXFvcBan_U)\n[5] csb.gov (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOgLDo1aoe9AU_3C4nfocls1UcFt7uzL8nsncbSFZAtO6u6Umooy_XPrY5OlrYVSI9wTNXBC6lmFnrXUiahR64ZzVFZga9c01YF3sVFw4fD-mXHjUdjAc2RK_I4ojAjzNT8YvfEQC4t5hFDVS6JQwl2raF1aV_gIpe9RjmNsEagoWzuICoM2zuKWVod8JtkZnM4p0XlWCFPQFUrIScbF4yiX32aNd5MnfxhRkTcr0P7mkR6l3A2EnATdzUSOTbkIf5ta_ZJITiAd6yJyuo57OI6HXL8ENJ2sN_gFba1O3hnqVcPM8jnlXPU-s=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Sector Investigation\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525870369-1e8d3d7167308",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Logic & Law\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525870369-1e8d3d7167308",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Logic & Law\" YouTube channel\":\n\nThe \"Logic & Law\" YouTube channel appears to be a thematic grouping rather than a single, distinct channel. Several YouTube videos and series discuss the intersection of logic and legal reasoning.\n\nKey content related to \"Logic & Law\" includes:\n*   **Justia Webinars:** A series titled \"Logic for Lawyers: Crafting Persuasive Legal Arguments\" features Ryan McCarl discussing legal reasoning, syllogisms, and the importance of procedure in legal arguments. These videos cover topics like multifaceted legal reasoning, legal syllogisms, conclusory reasoning, and how procedure affects legal arguments.[1][2][3][4]\n*   **Daniel Gallegos:** A video titled \"Intro to the Laws of Logic and Rules of Inference\" by Daniel Gallegos discusses fundamental laws of logic (identity, non-contradiction, excluded middle) and rules of inference, aiming to improve critical thinking.[5]\n*   **Vern Walker:** A video from the Logic and Reasoning Institute at James Madison University features Vern Walker discussing \"Logic and Legal Reasoning,\" touching on how logic is applied in law and the different models of reasoning across disciplines.[6]\n\nThese resources collectively explore how logical principles are applied in legal contexts, focusing on persuasive argumentation, legal syllogisms, and critical thinking for legal professionals and students.\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxkPmjAoyWDekcZZdogyAN-x9cVvAcPtIBzQeo3szR3o4Qw7JKg7wOIUdLMcZ95jjU8w0y0v-LRo_AbJSwb4gicSS83BPFPdjpw48U-oAUw9pdpBiWv1NOHYEaNSXFQixS-HUSTg==)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFpGrKgdUnkT2xsZKQ2IrVgvLUX2GbIRzK8ofPvNYzARP1GFuwp9I8aDLvOrYlcjMbiW1DN3qARG12LYsk7xEx0gpAaiuSGWNsm-_dY9jIsJhkmxu4xv20k_eDQjeIv8m7hbxPtg==)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo9Cg3Dd3X9HnORXWcR7dpZN6IxkIWDQ80yLD23Mb1Ip5JSIUcWfTSYMwbH8EZ0c0n-H_TumKzc4u-ovqtj6JEoi8A6b47fEUzSWxGYSFFnIvrE98b6MmV-iBoCRzBLh3W_tgmYA==)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcKKXWOamGRu475Uh387VvzCDrIUnMUYE6r-Qv7nfIis6IUEtMxgv4pFIbcZWIOFKFmKt-gZjWmP_WbeUKw5XFOn2HUXlEMSr5Q9XA0se2nbLsGwZi8Jm0V_EpNkBb9Gmq5QGp0Q==)\n[5] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPM7KQ4Dz0PoPeiXcr7z5G1yKqy_udXMxmpsR1vUiv0WMUW0EKxiWPg7KE5iyz6wJt_1WP-qeqGupncrs_ydgkRFRMPAkO6yK14FlQ45L3fpoUIUzGfZ4BFxA5mK7SNLtS-PPj0A==)\n[6] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf-piZ9QXZS5ln3nrnzLlf-j3v_88INExHW08Jk_iAy4zhREPObu-ANjC5T0XVQrneKgdtUPlQGIrpB7mtAyWNcQpZM8wQhgFY5wHQsHan3jShuJzxIP4ra9VHUjm5BoPNaXLGhA==)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Logic & Law\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525870553-c9b2a68c9e8a1",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Case Unsealed\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525870553-c9b2a68c9e8a1",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Case Unsealed\" YouTube channel\":\n\nThe \"Case Unsealed\" YouTube channel has 4 videos and its handle is `@CaseUnsealedUSA`.[1]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENGIldQ6lY6ZN-j9R5lUZUHN-7TewALe2oiEmkm9V-c9ABpizFXQAZlaQhFZUiRL_hfKQhwqTPktMconuU8qrhR9opBaPe1YkmH6Q2gjQdHIj5I4hyVdLf6QxPHABolMUFxA==)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Case Unsealed\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525870712-3f2e2dd023bb",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Case Vector\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525870712-3f2e2dd023bb",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Case Vector\" YouTube channel\":\n\nThe YouTube channel \"_vector_\" (handle `@_vector_`) is run by an American YouTuber known for creating reaction videos and skits.[1][2] The channel was launched on March 24, 2019, with the first video posted on April 22, 2021.[2]\n\nThe content primarily consists of comedy reactions and skits, with a focus on YouTube Shorts where he often recreates other YouTube videos or reacts to them.[1][2] He gained significant popularity through his TikTok account, which then led many followers to his YouTube channel.[2] As of the information available, the channel has over 24.9 million subscribers.[1]\n\nSources:\n[1] sportskeeda.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4-0yAJaP_FgIAEB9_SmuEaPBGpiFOORWaj2JCdTwCgTv4ANP7X09nNjap72U-ydYVaXk-7FOwWfzsfSlnmd4h9QGDpdk05dxUkoHF69Wv9fty4c6u3VxxJNhtxg4eSrKJvouPoLywpPrNVWWB)\n[2] fandom.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgwn3BfPzaGwt5UuyKxGM2PQZ8zBeJnAM_O1K5fEqKB6nFyw1OsC-8Jem2_fvCAVSggoxAPaqPMUdfKcV_FHNWB0mfLUll3ixTbfs4M1JMXVuz6tR2hpwgMT3IoHyPGp7K)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Case Vector\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525870925-c0bbea6c4e34e",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"The Inquiry\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525870925-c0bbea6c4e34e",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"The Inquiry\" YouTube channel\":\n\nThere are several YouTube channels and videos related to \"The Inquiry,\" primarily associated with official investigations or a movie.\n\nSome of the \"The Inquiry\" YouTube channels or content found include:\n*   **The Inquiry - Official Trailer**: This is a trailer for a film titled \"The Inquiry\"[1].\n*   **Parliament of Victoria**: This channel features content related to an inquiry into coercive high-control groups[2].\n*   **The Dawn Sturgess Inquiry**: This channel provides updates and statements from the inquiry into the death of Dawn Sturgess[3].\n*   **Post Office Horizon IT Inquiry**: This channel covers the statutory inquiry into the failings of the Horizon IT system at the Post Office[4][5][6].\n*   **UK Covid-19 Inquiry**: This channel streams public hearings and updates from the inquiry into the UK's response to the Covid-19 pandemic[7].\n*   **The Lampard Inquiry**: This channel introduces the team behind the Lampard Inquiry[8].\n*   **The Eljamel Inquiry**: This channel features an opening statement from the chair of the Eljamel Inquiry[9].\n\nIf you were looking for a specific type of \"The Inquiry\" YouTube channel, please provide more details.\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdzNnnV6VQCPslCmq9q_K3Tl9_XdiZTJ94CNDCzkEzqvRZ9TrpIMWvhhtU44q0T7EDNC3N5jOGCuOivKbY5eACbI_pCU1pEMh4CdmGCpN8kdgzdRt5yOka_e_vbuxxfQswM6ObSu4=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQMVClYnrmzauhUc5CdRRwtF8LeoEYkcaXLiPlOCYxCa169aQWmmGzkptzRTjmVrl903s7Y6CMU8-Q8gt69hLegBa6rH8gcMgxTMoWpwq1qa_gCnxBSESjPVmg6PesOmIrYHr7Qp4=)\n[3] independent-inquiry.uk (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1d4a32IMfyoCIz9gMwBkx5r5rOsirNrqaJ2cYeh1_Yo0IvC-k5MVcqxtlMW8Cchew1ec5r2BlcboVMKv4P_6C0Tmx8_v5EWeGehJn52foTgnPJJkO1LRWLuOa2N-g_IimT7Wg4dcce9GAAA==)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8vZ1ez4aeyeg_w-ZzE6KgGwp4UZmlok-XrNhxU8mB118uYC7bRKo0jEeEF3tRfjh7U3_24hdvD6lV4k7cpOzFfIBJ86lsmLNvyR40UoVHNQBMX33jfq8k0bQ0l6IHAlxetFbwRfc=)\n[5] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYqu3jfyqactkmRxmkM6eJnkg9npRIv1bWI839bKtmUAnmdxlagJtAqqaQKxprZyv_6X9sEhN6a_zH1KFrscg93O-MtlHaZn97aDm-md4ZvlcMszcMjweZJwHACoHlIRuBwoD05mkLSh55Y85f2Zdw46lG1aqvn1BwMw==)\n[6] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeOLO7ibwRrRiFLD1g3plSbrWNhs81c9Io57SybKAxG4oa4b-8M93XTFvzIbRQ5lnOeDylfHPh6_zA_RaCJGDHf7SeZoR10AXesUoqRxWrVQvyVL25pJRtofucWqtiw2rgwTx846m-Hwz5C1EvD62dVl6OycGbhYCm)\n[7] public-inquiry.uk (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-Ip291NsYMtC8kBM67h1Ea2Bq1wWPaUUK88Y_foR18FxFxKp7NxSdmkSwQ9L2VjsAWIT9VsKiypkzGS8sprLB3YFlfymeGagb5W4oWq6k3C6MQAlpZkGWgecf04E=)\n[8] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN5NEobE0MiyDLWbMfyXeCYPHPH6kFmPA8DeHcQ_eFyGPgdjr5-jgcnkMV8LwM6u7YZrRnftNV42vWZpPczVQ_Zggl0NDgi1Cw_wdxnO6AHxVwwTfIcGNi9Mw_h4uUfSoROt9WcgI=)\n[9] eljamelinquiry.scot (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4w_pEufmUn2ZfrYBD16I1zJwEBM73RZ8la5vaffTY5pMsQquFmZ4GhsTzkwqw4V94LwEFes0NwIXuAQdVB95BHXCGdlVODmn0DLhANjS6Cv8hMFeY2ZyiGeJW8NVLm5GvasOIrOKRbornMAPmVxQt-7M_g6GfYm6PK4A-UHB0oIN5M3k=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"The Inquiry\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525871178-5173135dcd563",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Cipher Case\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525871178-5173135dcd563",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Cipher Case\" YouTube channel\":\n\n\"Cipher Case\" refers to a significant political and legal matter in Pakistan involving former Prime Minister Imran Khan and ex-foreign minister Shah Mahmood Qureshi. It is not the name of a YouTube channel. Instead, various news organizations, such as WION, BOL News, and Dawn News English, have published videos on their YouTube channels reporting on the \"Cipher Case\"[1][2][3][4][5].\n\nThe case revolves around allegations that Imran Khan violated the Official Secrets Act by disclosing a classified diplomatic cable sent by the Pakistani Embassy in Washington in March 2022[1][3]. Khan claims this cable proves a conspiracy by the Pakistani military and the United States to overthrow his government[3][4]. Both Khan and Qureshi have pleaded not guilty, and the case has involved trials, appeals, and significant political implications in Pakistan[1][2][3][5].\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH74aw2t_HPsx_zjuMx8ng2IeBTCh5Cx1-N6oRZ7CoDRAQk1AoU0DegEXNlohnWOpvutzmC7KlLEFLbVHOSy8bmsbCARL5t3UImWzZaL-BZeYZl89si68kL5haXp-p43nT2QvXo7Ac=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRTobY2L_As9-TTSkw_6Vywupe7CzTzcxiuz8328w4bHyUMBh6KI6akxEsRi4j2xCcW0Os4lL8I8xHrhh5EaP_AQqCmIeEzg8--SAEqucOKBLDGG9F22mXHMXM4P05J9fRfiGEtj4=)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI3nwTIBWgac1vjDyHyr1rE-UB4rA_rUVIpkq0KBTigtyYKpaYwt7bFmn8dUz9Z_utYgRD_LUJ6bhGtOxS8Hsr6megeNg0ijuQunM5igRub76LH94rF3zQqkFw7baAMbgw3uiGqVE=)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK2eRjrvMcicbRHyo66ZrfpncS-g-Rf08lwyTHHlcxmS3mfRHeVJP1UCK2-6nkwk3K36e3BaEHAv31hp5hcojp4FuMfUDX5rXiC_l3Fmhq2LkRAmevGKXhZ7mzP4vw867gVIWrpSM=)\n[5] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd4gemkk_buc56e5_CWFMGubwVI6NVhLJ7BlTN1d-1hGsJ2T9FbNJiVTVwYtZOLqqOqBUQdhMOgUZ0xOQ0BvkpPe5yBEcdKFh1COSrquRfcoRAovN0GjxQjJeKyZh4OBaj0kZKunE=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Cipher Case\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525871378-c13652a1fdc6c",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Darker Dossier\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525871378-c13652a1fdc6c",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Darker Dossier\" YouTube channel\":\n\nThe YouTube channel you are likely referring to is \"The Dark Dossier\". It has 1.77K subscribers and features 36 videos.[1] The channel describes itself as a \"deep dive into the hidden, the forgotten, and the forbidden,\" covering topics such as historical events, political analyses, and mysteries.[1] Some video titles include \"The Leader Who Defeated America… Without Firing a Single Bullet!\" and \"The End of Secrecy: The 5 Most Dangerous Intelligence Leaks That Shook the World!\".[1]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPdBuQoji_ZqyNBZ13i9oQ7PXYwnZoSePz0Ek1lF1IeJMx3Ygem2VY8ZqYFEoKR9QHIe2oKU4JFrQbRvIZ0Fc8lAyfkI4Lv9va7sHI-iCIOWmRI3-bvnNw23wlcqautiWsu-iJV3Ba3vo=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Darker Dossier\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525871402-af8c307f92732",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Signal Crime\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525871402-af8c307f92732",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Signal Crime\" YouTube channel\":\n\nThere isn't one singular, prominent \"Signal Crime\" YouTube channel. However, several YouTube videos and a smaller channel use the phrase:\n\n*   **\"A Crime Short Film - Signal\"** is a short film uploaded in 2016 about criminals involved in a heist.[1]\n*   **\"What are Signal Crimes?\"** is a video from Oxford University Press featuring author Martin Innes, who explains the theory of how certain crime events send messages to people about their safety and security.[2]\n*   **\"True Crime Signal\"** is a YouTube channel that describes itself as \"the frequency for facts, not fiction\" and currently has one video.[3]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgzOcGY_UVnTLIcfoOAW8Cqjl0BLi6BX7N3vD3Q6uYiUTx0JagtOrlC6OJ8PQ2Ox7fU1Ks1G1FQ9zAMof6tHtUmTvxT7af8e-jKZsD0CKWrzdRIbcRFnfHbQR8hQhhiILC2VU9HWw=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxB6nSg6fyWhB0lhBAgCMahgFiOQEpkNWo9d7QwofcXSXjYbNr08XIbX8mi3Ahp6j9mGK6iwYu4X9g1yumBF0BiRw12EhUd_Wa2GUmWGPzD-NomuCNTTR_o3OVFizDDW4rKLNFQ5Q=)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0uI8JJhgQ0ukG572k8h1WAjXUNzFF32m6L-yteQ93FXPs5e_xl0TdBIFCuyRyy4Ie8bciAo6ocXB8TVyme25eAtvcw3sKRC6LCz8QxTnj9DRsZgH6rLpX06HvzBdSStCDR7w=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:51:53.162Z",
+          "resultDisplay": "Search results for \"\"Signal Crime\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        }
+      ]
+    },
+    {
+      "id": "0a29b4f5-ac52-4d5a-8e99-186b86856bd7",
+      "timestamp": "2025-12-12T07:52:04.187Z",
+      "type": "gemini",
+      "content": "I will check the availability of the final batch of potential channel names to ensure I have 10 strong suggestions.",
+      "thoughts": [
+        {
+          "subject": "Reviewing Potential Titles",
+          "description": "I'm currently evaluating title options based on the provided results. \"The Evidence Log\" feels too generic. \"Protocol Crime\" intrigues me, especially considering the \"Protocol\" element. However, I'm concerned it might lack the necessary punch. I'm exploring variations and considering the overall tone I want to achieve.",
+          "timestamp": "2025-12-12T07:51:57.873Z"
+        },
+        {
+          "subject": "Evaluating Title Suitability",
+          "description": "I'm now prioritizing the available titles, aiming for a final list of ten. \"Void Case\" and \"Static Evidence\" have been added to the contenders. I've also reconsidered \"Protocol Crime,\" finding its directness potentially appealing. Currently, I'm analyzing the potential for memorability and uniqueness.",
+          "timestamp": "2025-12-12T07:52:01.673Z"
+        },
+        {
+          "subject": "Refining Title Selections",
+          "description": "I've reviewed the second batch, confirming existing concerns, and added several more to the running. \"The Crime Index\", \"Modus File\", \"Void Case\", \"Archive 404\", \"Zero Motive\", and \"Verified Case\" are now on the shortlist. I'm focusing on originality and searchability for this final round.",
+          "timestamp": "2025-12-12T07:52:03.439Z"
+        }
+      ],
+      "tokens": {
+        "input": 15018,
+        "output": 141,
+        "cached": 3290,
+        "thoughts": 543,
+        "tool": 0,
+        "total": 15702
+      },
+      "model": "gemini-3-pro-preview",
+      "toolCalls": [
+        {
+          "id": "google_web_search-1765525923443-d155637fde6da8",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"The Crime Index\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525923443-d155637fde6da8",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"The Crime Index\" YouTube channel\":\n\nBased on the search results, there doesn't appear to be a single, dedicated YouTube channel specifically named \"The Crime Index.\" Instead, the term \"Crime Index\" is used in various contexts across several YouTube channels and videos that discuss crime statistics, analysis, and related topics.\n\nSome of the relevant content found includes:\n*   Videos from Statistics Canada explaining the \"Crime Severity Index\" (CSI)[1].\n*   Reports from organizations like the KBI (Kansas Bureau of Investigation) on their crime index reports[2].\n*   Channels such as \"Law Enforcement Analysis Podcasts\" feature discussions with analysts on topics like \"The Crime Index Analyst\"[3][4][5][6].\n*   A channel named \"@CAPIndexCrimeRisk\" focuses on crime risk analysis[7].\n*   The channel \"Aggregated: The Numbers Behind Crime\" discusses the \"Real-Time Crime Index\" (RTCI)[8].\n*   Discussions about the \"Global Organized Crime Index\"[9].\n\nTherefore, while there isn't one specific channel called \"The Crime Index,\" there are numerous resources on YouTube that delve into different aspects of crime indexes and analysis.\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-1gFeXCVq_ThOm9UEEBaF4EtKSOsoV9Ff0KssDub4j3AbMJ5vCMIW1BkzX6zoZbb0P9yhM4JQpW_f0lFao1wnsSlqWPypFC7m93lgBY29knxmeHwC2sCosPQy1Rw6TqbWcIH68Vs=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8gojmgy0AMq99MnggrF0b2GL0M0rtyWdFOs_aakyO1HBvdtusS9wMcfiz22cK7qk2osy1HybgYTtckmLeqVKOibELTMhyzLhqahHQe-KrBzVaxtTe0Pd1g0UfBy9N4SAUiRCsuIc=)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELn36r34LkJBqFLrVFzswlAebBxjt_0B5SDUFyPWMH9BAIXnkCPmKKqKHyd3jJPTHc1PmOQPIYb9S96szwos_vcyHLA-lqU_lVwcm34dzbpXxKDsN5iFH3gsKL6251QFGZ5wp9Bb0=)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFnC3g4H19FRqQuuHA-8x3wf56lsTkZ5suO7CzqDueHEJPgoEuNUJ3RFQ3YK9M69OZN88Ph9NkLYZTpimU3dWsXffeQrTmDsC9stV1rKxfrcxv0ylVesME3drTjeCgJMxnfAfO_wE=)\n[5] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHulyjjd821XgiA8eu3jPVBs8VfW3bf-68uDN3GapefKq0vfymSKbbN1IoLrov0A2itiwZJJgti6QdwrTNC_O8jQO6vVjLr_l1JMNJZ_l0BoHN45FHcso7mkmsklWV2VrqL91tbs8Q=)\n[6] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnkXU2vqekduN9F_OHKzPUlg_t5wKTSuo8XB0tQFxIsckyNRc2pNB51PzLrACyctft8TZDI-oq28bH01UuzT9AOGVFUuBGipsEqvV-axsdapsvZfeU8piBq2TD6KxlQh5NjPKqYZY=)\n[7] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEANJxrT6lARJhHuVpYLtNnOgal9OKuCya50O-FDUGxtsCAHFzV1N_S2qu5mjU_KXzvjh4157SOVoYNZ_9oHAGjwklDoUiqVqLPiY58RVqgAJAFeYZ15WeEX0qaAo3YbeLK1JgNfA==)\n[8] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV-1U46S1o9mgJzcUurLdD_t8J8Oh9eYCwYS9EXzulGIxQQHv0CUJvVM5kxIZBT6hljJTUykT0CXp98O79aS84-TtMoZ8t-9bCrb7vBsiCoDfNeDWNEKR3bGjC7pZuuWPT7xTH3Qg=)\n[9] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMfg_Dc1zraAtmDxRJtEy2ly2XCTP4K3jUXCaUONyHFjPeqMOEmeYoq1Ripi3ybb_X5lprc_-2mv9SxjafXbBIFCgp7gXVwp0NzbTZCHR5rN_jV2zmh_r72Ks4xc25Y3nkjdZ-ry4=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:52:41.460Z",
+          "resultDisplay": "Search results for \"\"The Crime Index\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525923443-d397995a9dea",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Modus File\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525923443-d397995a9dea",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Modus File\" YouTube channel\":\n\nThere isn't a single, definitive YouTube channel specifically named \"Modus File.\" The term \"Modus\" appears in various contexts across different YouTube channels and videos.\n\nHere are some of the prominent uses of \"Modus\" on YouTube:\n*   **Modus (Hypermode)**: This refers to an open-source, serverless framework for building functions and services powered by WebAssembly, often discussed in relation to AI and APIs. Videos on this topic can be found on the \"Hypermode\" YouTube channel.[1]\n*   **Modus 2.0**: This appears to be a software for creating virtual spaces, with tutorials available on how to import custom content like images and videos.[2][3]\n*   **Modus (Physical Modeling Synthesizer)**: There are tutorials and overviews for a physical modeling synthesizer called Modus.[4]\n*   **Modus (CMM Programming)**: Some videos relate to Coordinate Measuring Machine (CMM) programming using \"Modus.\"[5]\n*   **Modus Film Productions**: This is a video production company that shares highlights and projects on its YouTube channel.[6]\n*   **\"Modus File APK\"**: This phrase is used in public service announcements, particularly from BCA (an Indonesian bank), to warn about scams involving malicious APK files.[7]\n\nIf you are looking for a specific \"Modus File\" YouTube channel, please provide more details to help narrow down the search.\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3cK9oEuwA57Zzs8Xp31OCvqonL2XWasDk6tVtB2ssVXeGS923pmhP1yGeqlHT-SKhutBGkTEOCE3Yn1gvyjDZntHY4EEJ5pNuy6NIc6P_2nj5_yLpwPdNEdXJ63OpxTwvt2PMNlc=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIej7gINIkY3BrPKz5otBLUOAF3pXnrvJ86OLN3fO3doehARPuAtHGQ_FZpmWjzd218kZINxAdw1kvjDrBpWcOlc8tS9BSHJ8ZXlKDI4atCPSdH9lH7-Fwzdo1Hob3Vfn7Rxm3t74=)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0UGZpMWQR68qUo8U82rYYAU_aUAYHKqlcoEeDrXePcl9UdEy--jUYrCoFfh1o2sRgkg2JZd8Norj8BbED4wCoUD6IW1BUGbqxfcJCi48XaMUjFVhaHueYuQJuUlauOqvSoMKHNqM=)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHwDjbCUHlvQubW5_c8IBwBTagPOmEW-Whor3RKs8_oAw8Uel_Win_TzG6Sx7THuvNXzFxmtlpH4rFPmO3U_IMQQC0gOa6J72qbQLp8LkRqkHcgqkqCzFdzhnAVPQ1TU1pVDV9Ey0=)\n[5] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU5wKxNjurCDq6vPd83xrfOi3scrY67PJol8qJPsQR1_ZVJKHuw6JGhGJPIubVZ2QFKWkQWNwZFSpoLiduLRRMMYTU6o_ApNinOmfotA9CNVsIEhJigBhnb0hXk5VMjfSczX4=)\n[6] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzj3FdGn7X_kNDCkitPUbWGvdMC_uQGQVdgm_NGuuKSdGP6z4TRz6618WpyXPrDKy3UY3QJ1ML8ldN3yZcSOMEoOfkgKhgO20N-MzBl4ugyucHLP_A66nyletKz3cHsFQuHOEcscY=)\n[7] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQAzaz8a39pRU7njhv_c16wfu_bZqUEZcAZUJHHHnlKeFP4ajNRIRX_MapXbA6x1H7NycD36UkQ78n01hJZSHUJC9LNU7ha3oKsJGbgK9IFhPDvFZtAikxWXPSzrdaN7YJYDxCPL4=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:52:41.460Z",
+          "resultDisplay": "Search results for \"\"Modus File\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525923507-ded897b834d99",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Void Case\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525923507-ded897b834d99",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Void Case\" YouTube channel\":\n\nThere are a couple of YouTube channels that could be referred to as \"Void Case\" or similar:\n\n*   **Void Case Files (@VoidCaseFiles)**: This channel focuses on true crime stories, unsolved mysteries, and FBI case files. It has 740 subscribers and 20 videos.[1]\n*   **The Void (@thevoidyt)**: This is a more prominent crime and horror channel with over 171,000 subscribers.[2][3] It features content like \"The Dark Side of YouTube\" series.[3] There has been some discussion among viewers about whether this channel uses AI for its voiceovers.[2]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpuNaoC0Limoso36ITfWC3llL16MkwIaABw6tdLK6rZugHlJpLG5L-eHsCGa_wGgV0exW0k8JC-RPmBGLfK8bKkDukrarhLVowXrbynBMWIMWu32wGrECIsl3owT1Zruoa)\n[2] reddit.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTbjJx2pi6tgKHhgxSWwN-8MUJidxq2_LC-Lw9nod0_XKpX85Kw9AhPaVr6OzfCZiuzJEtL4IA4ZAbbs2Qy6BVGF83FXlwrK11oB41C44bOh6lzMz1a8UQg-DDrTayNgUt3TO6J3kVH_sEDN8k4GTpLSwkkqYZKFvo2H1YsN7nIJlXLuPVgWs=)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4AbYy7iwF9vsWG2a7b-bG9zZbYyhnjy9S9M4PDIL6O1fqPR6oHazDZKY08l3VqMCTd5uTt3gRbr3VpRXZGOuI2fqOoRcGxSl4wC6Oa1vrMRmxeurNYKWKJkBLbuRBkFwTJiDJaDc=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:52:41.460Z",
+          "resultDisplay": "Search results for \"\"Void Case\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525923706-f98adfe98baf3",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Archive 404\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525923706-f98adfe98baf3",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Archive 404\" YouTube channel\":\n\nThere are multiple YouTube channels and content series that incorporate \"Archive 404\" or \"404\" in their names. These include:\n\n*   **Archive-404 (@Archive404__Series)**: This channel has 35 subscribers and 23 videos, focusing on \"Unexpected Moments\" and \"CCTV CASE\" videos.[1][2]\n*   **Archive 404 (@Archive__404)**: With 51.9K subscribers and 416 videos, this channel explores \"meme culture\" and features videos like \"360° VR OIIA Cat x Ievan Polkka (OFFICIAL VIDEO)\".[3][4]\n*   **FINIX aRCHIVE 404**: This appears to be a video or series related to a music group named FINIX, with a video titled \"FINIX aRCHIVE 404: The First Fragment\".[5]\n*   **ARQUIVO 404**: This term is used in Portuguese-language YouTube content, often in the context of \"AniRap\" and \"Creepypastas\".[6]\n*   **Angel404archive**: A Reddit discussion mentions this channel, known for nostalgia videos, memes, and point-and-click games, with an \"Angel404 archive\" also available on YouTube.[7]\n\nThe use of \"404\" in these channel names often plays on the \"404 Not Found\" error, typically in relation to archived or meme-related content.\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCTeuF_CmScK3ey4xHacbDnIEE4WY_hNRqjBiLgJ9Nvp_6AfIpdeBz9iGE3H2oOGj3wsDc0TX7BGG736eXA2V_lWAgwWxx7qWwNKQZMcUlXfa4LNynsXG9XoVVpQSGOx7MBRLRA3w=)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9Ru2cwX-xCAG2j2qcuPGLC3NY3aLhR-zEQbHn50vo1LwUlGdoBJ-t51jv8ONv2yVKvcN9InPfXek4m45XjWDMfzd6WOeLB9wGWghY_4U6V2f_S_qDnxz6_JHxiKmXG2l7mfsR)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfBSvfo3vT6LBP3pWT-RAhJs29PidpH4kEgMnNjBhApA4LASzaJcpzg9L8rtEQti_CDOHqAubTMWpc2NFzdQv48det6aYNzS8KlOB3QQZu9JHKx6Q-V6soxuNr5p1NRWpzMVTVB6OnW_2MTXjH5pMusyzAH92_-zeHeA==)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnnnutWk2MsfzADsPR2s4yrA2rZlbZWrZywureDTMnB4H1AxGPpFDLkXjyiiigKy3mxWLZ47KPK1Ciw3nDrNq7fGPQ5Nx45AV3kE_F2VoY18pUGslIgq3Nj0ccJav4zOsnqa4W)\n[5] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5pNFvxEeGZA85JFzsZ5vokiDayjcYZp_0G_WQYy0izeYXXNwox0s9qWmnKxO4Re6D5PEj9Lh0Ydgu6c188Qqw5i-81jMbk3hWTAmW0JmTD73o1hp8Lm_SHhsFQS9Xx8lSpUNTLZQ=)\n[6] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIGmxk2Fj7LMVyKg4G-mlTHdIgyoDjuiArJ6dNPHnsUwf9K5WByqb0A4WsaQq8eTlXPDDOktFSZagzbBKeXld5JnUqduPkloeBRkkNxsaCPzig23PKg_UE1oL6DrDxYVl3WcRkWfI=)\n[7] reddit.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE63jJ4ZauKPAxStgpdssE3neRZtMDdkMbG95Pr7bz5vJeYtRDlyQCwIaDvP57gZFw_gwgQ-dBGjS9wG-pOJDf2J6emLHz1yi3hrBB97hzpf_4BRQVHRhbuJLse6V1hCnM1TcsbDq5jEfcUbgUpI3gc3HNITERpLJMVJ7kQEzWqjAP0ry9hqguKfeM=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:52:41.460Z",
+          "resultDisplay": "Search results for \"\"Archive 404\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525923909-4d494ad436222",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Zero Motive\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525923909-4d494ad436222",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Zero Motive\" YouTube channel\":\n\nThere are several YouTube channels that could be referred to as \"Zero Motive\" or similar:\n\n*   **Zero Motive (@zeromotive8399)**: This channel has 32 subscribers and 28 videos.[1]\n*   **Zero Dopamine Motivation**: This channel focuses on motivational content, featuring videos without music or distractions, and has 37.3K subscribers.[2]\n*   **Zero Motivation (JudesTube)**: This channel, with 56.1K subscribers, includes videos discussing feelings of unmotivation.[3]\n*   An older series titled \"Zero Motivation\" was part of the \"ChannelAbsoluteZero\" and concluded its first season in 2015.[4]\n*   The organization \"ZERO TO THREE,\" which focuses on early childhood development, also has a YouTube channel.[5]\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4SiR4q_tRt_KGqiBj1B8u-0GLdekLqil4StGmFJakonj5e1V2MIC6yfO7mZFT0Jfvpfo4TwzYgTSmn0OQbXUYK1t_lMB-Y6Sq5xBxuEHMu9pQ6rb-PaypMgrU6jBanNp8LTn5AWfqTqdkY0KYb35fCok2kc2rEPqImdOFiw==)\n[2] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtx2dfGHKKsf0v9lBlrqwJQTqhb_rPVoUndhEMdNbHBY_OWhTOkxtgmfy4A0bW57-7_vOzZevNHAKrbKaAEDKoLSru8UNoFApVadsoNni39nqbAXM97wkE2XCHX6QFa3lr51tHYM0=)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX4G-Og6dG9ezunrSFEOHPwhTkdaPjPtnb4TkSeHFkvlQn_LNfjDF7cjuML8xBQccoms61WVOXt0o0lT224fziefp9jlzLzG8-awcGKUyPds0kNT4wze35goCKFMj6e6fwRar-GQw=)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyLv5a74YUEg2vBtO4lBoFxm3HlQf3EAgDzTPpaaO7Yj_oHMEIpTz0qd8mBj53zuinLoMQUaxYtf72DVhgPNX1BTQ3bY5gH2E0rdVqoWiU_yIu_MwSxkWX6StxPOgOumQCKqao9Js=)\n[5] zerotothree.org (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJZkUMTlp6ZS0ySAyAqYuM_VFf7wZrWpSAngag7ldZnVM-2di2DG9IMF-hkB5VOnLmlNX-9cXvkyE9c4Ag3qPG-m5etwcahnXocNLwwkqPGFJluJpFykM=)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:52:41.460Z",
+          "resultDisplay": "Search results for \"\"Zero Motive\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525924112-1be0f35e46782",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Verified Case\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525924112-1be0f35e46782",
+                "name": "google_web_search",
+                "response": {
+                  "output": "Web search results for \"\"Verified Case\" YouTube channel\":\n\nI could not find a specific YouTube channel named \"Verified Case\" in my search results. It's possible the channel name might be slightly different, or it could be a smaller channel not widely indexed in general searches.\n\nHowever, my search did reveal information related to YouTube channels that cover true crime, some of which have been noted to use AI-generated stories and images[1][2]. There are many popular true crime channels that focus on detailed documentaries and analyses of real-life cases[3][4].\n\nGeneral information about YouTube channel verification indicates that a channel typically needs at least 100,000 subscribers to be eligible to apply for a verification badge, which signifies authenticity[5][6][7][8][9].\n\nSources:\n[1] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsHh-Juu-YXBrLf_bnUzCODQILdf_6C7tnldwVuXZB1_8Kubfiqr-GYy0pRxDCGcuxTgTuiYy5pS0iAcE2pEF4uRYkwC4kbPS7_aQt8M8p8-DR07xOISyr5nrrHmR4LjlyM3OUP7k=)\n[2] reddit.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLGUDVBaHQnOddAcf40r86c3--GucM-Ya56YuvBSKK1r_xdqPJ2cyIjbOgBRzal2oNlKKMZU73Slt7gvu0ejbXszDPuFhBgEOei2PSmoAxmDX1FiHQDhCfhccCN1Ga4xNgzHgOXYaF_AhjRztraKYYNNDZTDNPTkF3sAiyoJT8LBx0hCfzwAQD4Ky5cp-KPV07uf4AOS6aS0JXUDrkUQ==)\n[3] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxSNU1aUtEgQhgSfmzJJswSh0hPYDeE-k7wknfj9ogrXmrUtD3SQQMM0RVKGm0AeU9vjmxR9QrG21rPyURESWZ7RCNkWg0ivXODkJad4cnV_zpxDLNl9kUZrLHVNp2o2XFgB3LQcE=)\n[4] youtube.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaaEUTmNL2006S65dwu-Izy-BgG_DkrFKKfXcKDdvqXVFTKndGgG2e4eJDQqXbNi7r6dLUYKssGufgJWphCdZTd1raTBOc49KISihcmOOCLe72-EAEDKAvRi2U9rcG942U84llkvM=)\n[5] favoree.io (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpLTZqAvr4RCxgMLQfN6T1qEuyx3TjmLzmdKliB5ZDEoIdBjXno5w4BLDos0wHMO-hZhO9mrpYuQkDSKbtLBt0ntPsd70Paoe5r0qjeo1YXBT0BWZZyV8HE40BuauLY6w_95HPBjgTwc1HOzwMlX94fg==)\n[6] socialchamp.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHSB_KjHqqhMoGkOR_wYyQISXE4htnSibHd8mhQjfSIw5-sS9BBEQG2SCxjPOBA2YlS-51pBAE2tnLpnopeTyXBcTuCPtf3S2_tTBTiK-goiSx-_jIuY9zOpjZ6BDJTF-5W2tOGxF5MyLopQHdt8mCezZbZxinRAiWXmA=)\n[7] bestyoutubeviews.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcyVwuJr63G4A1_hGvdJjedcsHRcU9VGyEkkoVtpoGU9ly85_O2h4XNHdN-zLSS0euTBJpvDXjf3OkJKXshfcPv_KMFiz-yTslJ9nSRCTxCtgQACwqVyQZq5yoFSNm-nKw4KxdW2y9V6dHEiqOQCqlmAjMBfSutQ4-Tl85_PN2L5QWz_bcrwBSATH5G24QLurRYIJrOg==)\n[8] google.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN3nnlGgJbjseWpGjF9c96ErYBYQMS14RnbNb736nOHJtlVI5loHh-ALWdUJvT3ZEYvvmFysj4AxTqmHse5c-rz6SBY3hmK16i0SOTou7tZ4oYj7XxLASFQ99bulR3wteZfwwpZ8-uWHgnmk2xKzrV2JI=)\n[9] napoleoncat.com (https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6wk5M4cf6_Zn8ZKXcE5lgf9MyjqljqqRc1T3Ma1ORpjdfjv4JNnrADb9CqRyAB_9raSMDGroM-2v86baKfTcgYKUoV2QenAJwoxskHAkmq06i5E3oMfOVKbpDTgbsjD7RQgk7VwFlWAWEGclDSGTfbc8ze10Sxg==)"
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:52:41.460Z",
+          "resultDisplay": "Search results for \"\"Verified Case\" YouTube channel\" returned.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        },
+        {
+          "id": "google_web_search-1765525924172-868817a0430af",
+          "name": "google_web_search",
+          "args": {
+            "query": "\"Primary Suspect\" YouTube channel"
+          },
+          "result": [
+            {
+              "functionResponse": {
+                "id": "google_web_search-1765525924172-868817a0430af",
+                "name": "google_web_search",
+                "response": {
+                  "output": "No search results or information found for query: \"\"Primary Suspect\" YouTube channel\""
+                }
+              }
+            }
+          ],
+          "status": "success",
+          "timestamp": "2025-12-12T07:52:41.460Z",
+          "resultDisplay": "No information found.",
+          "displayName": "GoogleSearch",
+          "description": "Performs a web search using Google Search (via the Gemini API) and returns the results. This tool is useful for finding information on the internet based on a query.",
+          "renderOutputAsMarkdown": true
+        }
+      ]
+    },
+    {
+      "id": "f830f68c-6b6d-4d4f-bcc0-535d90ddf9bd",
+      "timestamp": "2025-12-12T07:52:59.723Z",
+      "type": "gemini",
+      "content": "Here are 10 channel name suggestions based on your requirements, focusing on a professional, investigative tone that bridges the gap between internet mysteries and traditional true crime.\n\n### 1. Modern Motive\n- **Explanation:** A punchy, alliterative name that suggests a focus on the *psychology* (\"motive\") behind crimes, while \"Modern\" signals that you cover current, digital-age mysteries (scams, cybercrime) alongside traditional ones.\n- **Availability:** **Available**. Search results show a \"Modern Motivation\" channel (re-uploaded clips), but no dedicated true crime channel with this exact name.\n\n### 2. Trace Pattern\n- **Explanation:** \"Trace\" alludes to both digital footprints (internet mysteries) and physical evidence (forensics). \"Pattern\" suggests the analytical, puzzle-solving nature of your deep dives.\n- **Availability:** **Available**. Currently, this term is primarily used in sewing/dressmaking tutorials. There is no major crime channel using this brand, making it a unique find.\n\n### 3. Verified Case\n- **Explanation:** \"Verified\" nods to the internet age (social media verification, checkmarks, scams), while \"Case\" grounds it in traditional detective work. It sounds authoritative and trustworthy.\n- **Availability:** **Available**. \"Verified Record\" and similar terms exist in gaming, but \"Verified Case\" appears to be unclaimed as a specific channel brand.\n\n### 4. Modus File\n- **Explanation:** Plays on \"Modus Operandi\" (M.O.), a core concept in criminal investigation. \"File\" gives it a documentary/archive feel and also relates to computer files/data for the cybercrime aspect.\n- **Availability:** **Available**. \"Modus\" is used in software and tech, but \"Modus File\" is not a current channel name.\n\n### 5. The Crime Index\n- **Explanation:** Sounds like a comprehensive, data-driven resource. An \"Index\" implies a catalog of knowledge, fitting for a channel with both deep dives and explainers.\n- **Availability:** **Available**. The term is used in statistical reporting (e.g., \"Crime Severity Index\"), but there is no single \"The Crime Index\" channel dominating the search results.\n\n### 6. Case Vector\n- **Explanation:** \"Vector\" is a term used in both physics (direction/magnitude) and cybersecurity (attack vector). It sounds sharp, modern, and implies a precise line of investigation.\n- **Availability:** **Available**. There is a comedy channel called \"_vector_\", but \"Case Vector\" is distinct and unused in the crime niche.\n\n### 7. Sector Investigation\n- **Explanation:** \"Sector\" can refer to a physical area (police beat) or a digital sector (hard drives/internet). It sounds institutional and serious, like a specialized task force.\n- **Availability:** **Available**. The term is generic enough to be brandable without conflicting with a specific existing creator.\n\n### 8. Primary Suspect\n- **Explanation:** A classic, instantly recognizable law enforcement term. It promises a focus on the individuals behind the crimes—the con artists, killers, and scammers.\n- **Availability:** **Available**. While \"Prime Suspect\" is a famous TV show, \"Primary Suspect\" does not appear to be the name of a major YouTube channel.\n\n### 9. Logic & Law\n- **Explanation:** Appeals to the \"puzzle enthusiast\" demographic. It suggests your videos will focus on the deduction process and the legal outcomes (\"how they got caught\").\n- **Availability:** **Available**. This phrase is currently used as a thematic title for various legal educational videos but is not a standalone channel brand.\n\n### 10. Protocol Crime\n- **Explanation:** \"Protocol\" implies a procedural, step-by-step breakdown of how crimes are committed or solved. It fits well with the \"how it happened\" educational angle.\n- **Availability:** **Available**. There is a specific video episode titled \"Protocol\" by another creator, but no channel is using \"Protocol Crime\" as its main handle.",
+      "thoughts": [
+        {
+          "subject": "Investigating the Crime Index",
+          "description": "I've been looking into the final batch, starting with the Crime Index. It seems to be a statistical term, not a specific channel. I've noted that it's claimable, but I'm moving on to the Modus File.",
+          "timestamp": "2025-12-12T07:52:45.082Z"
+        },
+        {
+          "subject": "Reviewing Channel Availability",
+          "description": "I've moved on to examining the proposed channel names for availability. \"Verified Case\" and \"Primary Suspect\" both seem open, which is promising. Also, I've confirmed that \"The Crime Index\" and \"Modus File\" are available. Currently, I'm focusing on \"Trace Pattern\", \"Modern Motive\", and \"Case Vector\", which all have potential.",
+          "timestamp": "2025-12-12T07:52:48.391Z"
+        },
+        {
+          "subject": "Formulating the Response",
+          "description": "I'm structuring the selected list for the report, including explanations and status for each channel name. I've re-confirmed \"Primary Suspect\" is safe, despite the popularity of the term and the existence of \"Prime Suspect\". The final list is now ready for presentation.",
+          "timestamp": "2025-12-12T07:52:51.489Z"
+        }
+      ],
+      "tokens": {
+        "input": 21818,
+        "output": 849,
+        "cached": 6767,
+        "thoughts": 662,
+        "tool": 0,
+        "total": 23329
+      },
+      "model": "gemini-3-pro-preview"
+    }
+  ]
+}

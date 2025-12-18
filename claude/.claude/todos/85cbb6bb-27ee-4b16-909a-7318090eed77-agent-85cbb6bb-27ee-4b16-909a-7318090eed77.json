@@ -1,0 +1,17 @@
+[
+  {
+    "content": "Update code for flat games folder structure",
+    "status": "completed",
+    "activeForm": "Updating code structure"
+  },
+  {
+    "content": "Wait for manual file copy to complete",
+    "status": "completed",
+    "activeForm": "Waiting for copy"
+  },
+  {
+    "content": "Rebuild and test portable launcher",
+    "status": "in_progress",
+    "activeForm": "Rebuilding and testing"
+  }
+]

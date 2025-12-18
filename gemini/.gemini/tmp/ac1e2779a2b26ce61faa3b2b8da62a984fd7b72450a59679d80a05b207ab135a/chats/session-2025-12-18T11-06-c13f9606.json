@@ -1,0 +1,41 @@
+{
+  "sessionId": "c13f9606-aa21-452e-ae52-88837329f574",
+  "projectHash": "ac1e2779a2b26ce61faa3b2b8da62a984fd7b72450a59679d80a05b207ab135a",
+  "startTime": "2025-12-18T11:06:27.172Z",
+  "lastUpdated": "2025-12-18T11:06:29.874Z",
+  "messages": [
+    {
+      "id": "76551d12-2ee4-4b2a-9b42-7d8b9c57c6e0",
+      "timestamp": "2025-12-18T11:06:27.172Z",
+      "type": "user",
+      "content": "What is 2+2?\n\n\n"
+    },
+    {
+      "id": "35f07266-f9c9-47eb-90f3-515b200f38fb",
+      "timestamp": "2025-12-18T11:06:29.874Z",
+      "type": "gemini",
+      "content": "4",
+      "thoughts": [
+        {
+          "subject": "Calculating the Sum",
+          "description": "I've considered the user's straightforward request for 2+2. The task is basic arithmetic, no fancy processing needed. My response, in keeping with the instructions, will be direct and succinct, avoiding unnecessary complexities or system interactions.",
+          "timestamp": "2025-12-18T11:06:28.946Z"
+        },
+        {
+          "subject": "Responding Directly",
+          "description": "I've successfully identified the user's intent: to determine the sum of 2 and 2. My initial analysis focused on the simplicity of the task, prompting me to consider a direct answer. I re-evaluated the agent's role, as defined in the instructions, and ensured that I adopted the appropriate professional and concise tone for the output. I now see the solution clearly, and am preparing to deliver it.",
+          "timestamp": "2025-12-18T11:06:29.841Z"
+        }
+      ],
+      "tokens": {
+        "input": 6527,
+        "output": 1,
+        "cached": 3458,
+        "thoughts": 183,
+        "tool": 0,
+        "total": 6711
+      },
+      "model": "gemini-3-flash-preview"
+    }
+  ]
+}
