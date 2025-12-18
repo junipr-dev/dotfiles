@@ -68,3 +68,7 @@ yarn-error.log*
 *.key
 credentials.json
 secrets.json
+
+# Session notes (local only, not committed)
+.session-notes.md
+SESSION-NOTES.md
